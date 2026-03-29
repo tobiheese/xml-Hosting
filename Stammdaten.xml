@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Referatsliste>
+  <!-- Abteilung S -->
+  <Referat>
+    <ID>Referat S0</ID>
+    <Name>Referat S0</Name>
+    <Bereich>Serviceabteilung (S)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat S1</ID>
+    <Name>Referat S1</Name>
+    <Bereich>Serviceabteilung (S)</Bereich>
+  </Referat>
+<Referat>
+    <ID>Referat S2</ID>
+    <Name>Referat S2</Name>
+    <Bereich>Serviceabteilung (S)</Bereich>
+  </Referat>
+<Referat>
+    <ID>Referat S3</ID>
+    <Name>Referat S3</Name>
+    <Bereich>Serviceabteilung (S)</Bereich>
+  </Referat>
+<Referat>
+    <ID>Referat S4</ID>
+    <Name>Referat S4</Name>
+    <Bereich>Serviceabteilung (S)</Bereich>
+  </Referat>
+  <!-- Abteilung F -->
+  <Referat>
+    <ID>Referat F0</ID>
+    <Name>Referat F0</Name>
+    <Bereich>Fachabteilung (F)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat F1</ID>
+    <Name>Referat F1</Name>
+    <Bereich>Fachabteilung (F)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat F2a</ID>
+    <Name>Referat F2a</Name>
+    <Bereich>Fachabteilung (F)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat F2b</ID>
+    <Name>Referat F2b</Name>
+    <Bereich>Fachabteilung (F)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat F3</ID>
+    <Name>Referat F3</Name>
+    <Bereich>Fachabteilung (F)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat F4</ID>
+    <Name>Referat F4</Name>
+    <Bereich>Fachabteilung (F)</Bereich>
+  </Referat>
+  <!-- Abteilung B -->
+  <Referat>
+    <ID>Referat B0</ID>
+    <Name>Referat F0</Name>
+    <Bereich>Fachabteilung (B)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat B1</ID>
+    <Name>Referat B1</Name>
+    <Bereich>Fachabteilung (B)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat B2</ID>
+    <Name>Referat B2</Name>
+    <Bereich>Fachabteilung (B)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat B3</ID>
+    <Name>Referat B3</Name>
+    <Bereich>Fachabteilung (B)</Bereich>
+  </Referat>
+ <!-- Abteilung P -->
+  <Referat>
+    <ID>Referat P0</ID>
+    <Name>Referat P0</Name>
+    <Bereich>Fachabteilung (P)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat P1</ID>
+    <Name>Referat P1</Name>
+    <Bereich>Fachabteilung (P)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat P2</ID>
+    <Name>Referat P2</Name>
+    <Bereich>Fachabteilung (P)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat P3</ID>
+    <Name>Referat P3</Name>
+    <Bereich>Fachabteilung (P)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat P4</ID>
+    <Name>Referat P4</Name>
+    <Bereich>Fachabteilung (P)</Bereich>
+  </Referat>
+<!-- Abteilung L -->
+  <Referat>
+    <ID>Referat L0</ID>
+    <Name>Referat L0</Name>
+    <Bereich>Fachabteilung (L)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat L1</ID>
+    <Name>Referat L1</Name>
+    <Bereich>Fachabteilung (L)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat L2</ID>
+    <Name>Referat L2</Name>
+    <Bereich>Fachabteilung (L)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat L3</ID>
+    <Name>Referat L3</Name>
+    <Bereich>Fachabteilung (L)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat L4</ID>
+    <Name>Referat L4</Name>
+    <Bereich>Fachabteilung (L)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat L5</ID>
+    <Name>Referat L5</Name>
+    <Bereich>Fachabteilung (L)</Bereich>
+  </Referat>
+<!-- Abteilung V -->
+  <Referat>
+    <ID>Referat V0</ID>
+    <Name>Referat V0</Name>
+    <Bereich>Fachabteilung (V)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat V1</ID>
+    <Name>Referat V1</Name>
+    <Bereich>Fachabteilung (V)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat V2</ID>
+    <Name>Referat V2</Name>
+    <Bereich>Fachabteilung (V)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat V3</ID>
+    <Name>Referat V3</Name>
+    <Bereich>Fachabteilung (V)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat V4</ID>
+    <Name>Referat V4</Name>
+    <Bereich>Fachabteilung (V)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat V5</ID>
+    <Name>Referat V5</Name>
+    <Bereich>Fachabteilung (V)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat V6</ID>
+    <Name>Referat V6</Name>
+    <Bereich>Fachabteilung (V)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat V7</ID>
+    <Name>Referat V7</Name>
+    <Bereich>Fachabteilung (V)</Bereich>
+  </Referat>
+  <Referat>
+    <ID>Referat V8</ID>
+    <Name>Referat V8</Name>
+    <Bereich>Fachabteilung (V)</Bereich>
+  </Referat>
+</Referatsliste>
